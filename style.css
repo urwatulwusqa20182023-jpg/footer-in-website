@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+    font-family: Helvetica,Arial, Helvetica, sans-serif;
+    background-color: plum;
+    
+}
+h1{
+    color: black;
+
+}
+.carousal-container{
+margin: 20px auto;
+width: 500px;
+}
+.mySlides{
+
+    display: none;
+    width: 500px;
+    height: 300px;
+    border-radius: 5px solid salmon;
+    box-shadow: 0 0 10px gray;
+
+
+}
+#caption{
+    font-size: 20px;
+    margin-top: 30px;
+
+}
+#number{
+    font-size: 15px;
+    color: gray;
+}
